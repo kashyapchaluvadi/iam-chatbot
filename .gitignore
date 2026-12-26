@@ -1,0 +1,15 @@
+# Secrets and personal data - never publish these
+.env
+.streamlit/secrets.toml
+users.db
+report_log.txt
+
+# Big or rebuildable folders
+venv/
+chroma_db/
+docs_src/
+
+# Python / editor files
+__pycache__/
+*.pyc
+.vscode/
